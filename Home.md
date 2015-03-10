@@ -16,7 +16,9 @@ Les routes permettent d'associer a un nom de page une fonction. Ainsi quand vous
 Vous appelez en faite la page **home**. 
 
 Dans le fichier **config/routes.php** vous avez l'ensemble des routes definit
-`$routes->add('home', new Routing\Route(  'CMS\\Controller\\HomeController::indexAction'));`
+
+    $routes->add('home', new Routing\Route(  'CMS\\Controller\\HomeController::indexAction'));
+
 Ceci veux dire que la page **home** (que l'on appel avec **index.php?page=home**) correspond a la fonction indexAction de la classe **CMS\\Controller\\HomeController::indexAction**
 
 
