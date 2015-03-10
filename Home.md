@@ -26,11 +26,11 @@ Controller
 ==========
 Les controllers sont ces classes ou chaque fonction correspond a une pages. Revenons sur not HomeController
 
-   class HomeController extends \Arch\Controller{
+    class HomeController extends \Arch\Controller{
         public function indexAction(){
-    		return $this->render('Default/home.html.twig');
-       }
-   }
+            return $this->render('Default/home.html.twig');
+        }
+    }
 
 Cette fonction **indexAction** est la fonction qui affiche la page home. Pour le moment elle est tres simple elle se contente de monter une **View**
 
