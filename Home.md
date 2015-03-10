@@ -1,5 +1,10 @@
 Welcome to the psychic-octo-adventure wiki!
 
+
+Avant de tenter quoi que ce soit placer vous dans le dossier et lancer la commande
+
+    php composer.phar install
+
 # Psychic Octo Adventure
 
 Les differents composants
