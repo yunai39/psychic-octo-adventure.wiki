@@ -57,3 +57,31 @@ et dans votre fichier twig pour l'affichage
 
 
 La puissance d'un modèle MVC, c'est que vous allez faire tout vos traitement dans Votre controller et tout vos rendu dans les fichier twig
+
+
+Les systèmes de gestion de BDD
+==============================
+
+Il y a un petit système de gestion de base de donnée, directement intégrée dans les controller. Ce système vous permet de recuperer des elements de la base de donnée, d'en ajouter ou de les mettres à jour.
+
+Le databasesManager est accesible depuis n'importe quel controller en fesant getDatabaseManager
+Vous obtenez un objet qui vas permettre de gérer les entitées.
+
+        $newMembre = new Membre();
+        $membres = $db->getFinder('CMS\Model\Membre')->getAll();
+        //Membre d'id 1
+        $membre1 = $db->getFinder('CMS\Model\Membre')->get(1);
+
+Creation d'un Membre
+
+        $db = $this->getDatabaseManager();
+        $newMembre = new Membre();
+        $newMembre->setLogin('a')->setNom('lola')->setPrenom('zaza');
+        $db->add($newMembre);
+
+Pour que ce systeme fonctionne il faut pour chaque table créer un Class heritant de Arch\Connect\Entity
+et de cree les attribut ainsi que des getter et setter
+
+Attention !! Le nom de la table et les attribut doivent ^etre les memes qu'en BDD
+
+
