@@ -12,7 +12,7 @@ Quand vous voulez accéder au site vous devez vous rendre dans le dossier web/ s
 
 En MVC les pages sont en faite générer par des fonctions.
 
-Routing
+[Routing](https://github.com/yunai39/psychic-octo-adventure/wiki/Routing)
 =======
 Les routes permettent d'associer a un nom de page une fonction. Ainsi quand vous faites **index.php?page=home**
 Vous appelez en faite la page **home**. 
@@ -24,7 +24,7 @@ Dans le fichier **config/routes.php** vous avez l'ensemble des routes définit
 Ceci veux dire que la page **home** (que l'on appel avec **index.php?page=home**) correspond a la fonction indexAction de la classe **CMS\\Controller\\HomeController::indexAction**
 
 
-Controller
+[Controller](https://github.com/yunai39/psychic-octo-adventure/wiki/Conroller)
 ==========
 Les controllers sont ces classes ou chaque fonction correspond a une pages. Revenons sur notre HomeController
 
@@ -38,7 +38,7 @@ Cette fonction **indexAction** est la fonction qui affiche la page home. Pour le
 
 Mais on pourrait imaginer quel fait des requêtes SQL des vérifications, de l'authentification
 
-Twig
+[Twig](https://github.com/yunai39/psychic-octo-adventure/wiki/Twig)
 ====
 
 Twig est le moteur de templates. Il est appelle dans la fonction **indexAction** quand on appel **render**
