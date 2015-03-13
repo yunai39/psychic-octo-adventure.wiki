@@ -89,3 +89,9 @@ Enfin si vous voulez seulement avoir un objet PDO de connexion:
         $conn = $this->getDatabaseManager()->getConnect();
 
 
+[Session](https://github.com/yunai39/psychic-octo-adventure/wiki/Session)
+======
+
+Vous pouvez accèder au session depuis n'importe quel controller en fesant 
+
+        $session = $this->getSession();
