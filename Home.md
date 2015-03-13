@@ -84,4 +84,8 @@ et de cree les attribut ainsi que des getter et setter
 
 Attention !! Le nom de la table et les attribut doivent ^etre les memes qu'en BDD
 
+Enfin si vous voulez seulement avoir un objet PDO de connexion:
+
+        $conn = $this->getDatabaseManager()->getConnect();
+
 
